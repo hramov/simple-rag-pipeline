@@ -1,57 +1,3 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAG Service — README</title>
-<style>
-  :root {
-    --bg: #0d1117; --fg: #c9d1d9; --muted: #8b949e;
-    --accent: #58a6ff; --border: #30363d; --code-bg: #161b22;
-    --green: #3fb950; --yellow: #d29922;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--fg);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6;
-  }
-  .container { max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; }
-  h1, h2, h3 { color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-  h1 { font-size: 2em; border-bottom: 2px solid var(--accent); }
-  h2 { margin-top: 48px; font-size: 1.5em; }
-  h3 { margin-top: 32px; font-size: 1.2em; border-bottom: none; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  code {
-    background: var(--code-bg); padding: 2px 6px; border-radius: 4px;
-    font-family: "SF Mono", Consolas, Monaco, monospace; font-size: 0.9em;
-    color: #f0c000;
-  }
-  pre {
-    background: var(--code-bg); padding: 16px; border-radius: 8px;
-    overflow-x: auto; border: 1px solid var(--border);
-  }
-  pre code { background: none; padding: 0; color: var(--fg); }
-  ul, ol { padding-left: 24px; }
-  li { margin: 6px 0; }
-  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
-  th, td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
-  th { background: var(--code-bg); }
-  .toc {
-    background: var(--code-bg); border: 1px solid var(--border);
-    border-radius: 8px; padding: 16px 24px; margin: 24px 0;
-  }
-  .toc ul { margin: 0; }
-  hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
-  .badge {
-    display: inline-block; padding: 2px 8px; border-radius: 12px;
-    font-size: 0.75em; background: var(--green); color: #000;
-    font-weight: 600; margin-left: 8px; vertical-align: middle;
-  }
-</style>
-</head>
-<body>
 <div class="container">
 
 <h1>RAG Service <span class="badge">NestJS</span></h1>
@@ -270,5 +216,3 @@ export class DocumentExtractorFactory {
 <p style="color: var(--muted); font-size: 0.9em;">Лицензия: MIT</p>
 
 </div>
-</body>
-</html>
